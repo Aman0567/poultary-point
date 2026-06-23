@@ -1,0 +1,27 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/poultary_point
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+app:
+  jwt:
+    # A 512-bit secure secret key (Base64 encoded representation of a custom string)
+    secret: dGhpc2lzYW11Y2htb3Jlc2VjdXJlc2VjcmV0a2V5Zm9ycG91bHRhcnlwb2ludGVjb21tZXJjZXBsYXRmb3Jtd2hpY2hzaG91bGRiZWF0bGVhc3Q1MTJiaXRzbG9uZw==
+    # Token valid for 24 hours (86400000 milliseconds)
+    expirationMs: 86400000

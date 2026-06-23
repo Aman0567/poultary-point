@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+.env
+db.json
+.gemini/
+.agents/
+.vscode/
+.idea/
+*.log
