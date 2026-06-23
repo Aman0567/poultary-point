@@ -428,6 +428,10 @@ apiRouter.delete('/admin/products/:id', authenticateToken, requireAdmin, (req, r
   res.json({ message: 'Product deleted successfully.' });
 });
 
+app.get('/', (req, res) => {
+  res.json({ message: "Poultary Point API is running!" });
+});
+
 app.use('/api', apiRouter);
 
 const startServer = async () => {
